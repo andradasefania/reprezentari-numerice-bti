@@ -342,7 +342,3 @@ int main(void) {
 
     return 0;
 }
-
-git remote add origin https://github.com/andradasefania/reprezentari-numerice-bti.git
-git branch -M main
-git push -u origin main
